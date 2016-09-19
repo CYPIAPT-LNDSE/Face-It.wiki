@@ -29,3 +29,5 @@
     12. Words must be big.
     13. Each sentence should be as short as possible, not more than 15 words.
     14. Each document must be short. 
+
+* https://medium.com/@dmahmarian/a-summer-designing-for-autism-5859f8096b0b#.fqu6csx2b
